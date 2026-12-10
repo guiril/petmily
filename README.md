@@ -22,6 +22,10 @@ Live site: [petmily-flame.vercel.app](https://petmily-flame.vercel.app)
 - 分頁瀏覽，避免一次載入過多資料
 - 響應式版面，桌面版左側 Sidebar，手機版底部 Bottom Sheet
 
+## 設計協作
+
+初版介面是用 Claude Code 輔助做出來的。功能確定之後，由設計師 Lan 重新設計 UI。
+
 ## Tech Stack
 
 - **Next.js 16** — App Router、Server Components 讀取靜態 JSON
